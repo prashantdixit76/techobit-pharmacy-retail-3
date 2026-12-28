@@ -101,6 +101,41 @@ footer .sample{margin-top:26px;padding-top:16px;font-size:.8rem;opacity:.75}
 .step h3{margin-bottom:6px}
 .step p{color:var(--mut);font-size:.94rem}
 
+
+/* responsive + alignment polish */
+@media(max-width:640px){
+ .wrap{width:calc(100% - 32px)}
+ body{font-size:16px}
+ .sec{padding:40px 0 6px}
+ .panel{padding:18px}
+ .btns{gap:10px}
+ .btns .btn{flex:1 1 42%;justify-content:center;text-align:center;padding:13px 12px}
+ .btns .btn-plain{flex:1 1 100%}
+ table{font-size:.86rem}
+ th,td{padding:8px 9px}
+ .stock-wrap table{min-width:520px}
+ .timeline div{grid-template-columns:86px 1fr;gap:12px}
+ .topbar span[style],.utility span[style]{margin-left:0!important}
+ .brandrow{gap:12px}
+ .headcta{display:none!important}
+ .badge-float{left:10px}
+ .note-card{right:8px}
+ .sec-head{gap:10px}
+ .sec-head a{margin-left:auto}
+ .tiles{gap:11px}
+ .tile{padding:16px}
+ .info-grid div{padding:14px}
+ .qr{width:160px;height:160px}
+ .sticky-bar a{padding:15px 8px}
+ .crossbig{width:48px;height:48px;font-size:32px}
+ .brandrow .bname{font-size:1.38rem}
+ .brandrow{flex-wrap:nowrap}
+ .hero-photo::after{inset:14px -10px -14px 14px}
+}
+@media(max-width:760px){
+ .hero{min-height:0}
+}
+
 header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .brandrow{display:flex;align-items:center;gap:14px;padding:16px 0}
 .logo-dot{width:48px;height:48px;flex:none;border-radius:16px;background:linear-gradient(135deg,var(--accent),#12a3ad);color:#fff;display:grid;place-items:center;font-size:28px;font-weight:800}
